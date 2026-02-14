@@ -1,0 +1,12 @@
+﻿  main.cpp
+D:\MyOpenGL-assignment-02\MyOpenGL-assignment-02\Time.h(14,29): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\MyOpenGL-assignment-02\MyOpenGL-assignment-02\main.cpp(78,8): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+D:\MyOpenGL-assignment-02\MyOpenGL-assignment-02\main.cpp(312,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\MyOpenGL-assignment-02\MyOpenGL-assignment-02\main.cpp(313,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\MyOpenGL-assignment-02\MyOpenGL-assignment-02\main.cpp(317,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\MyOpenGL-assignment-02\MyOpenGL-assignment-02\main.cpp(318,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\MyOpenGL-assignment-02\MyOpenGL-assignment-02\main.cpp(319,10): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\MyOpenGL-assignment-02\MyOpenGL-assignment-02\main.cpp(320,10): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  MyOpenGL-assignment-02.vcxproj -> D:\MyOpenGL-assignment-02\x64\Debug\MyOpenGL-assignment-02.exe
